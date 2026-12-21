@@ -3,7 +3,7 @@ library(dplyr)
 library(OpenMx)
 library(foreach)
 library(doParallel)
-Simulate_IV <- function(Nrep = 100, N=1000, p1=0.35,p2=0.25, beta_o_e=0, beta_f_e=0, beta_m_e=0, beta_u_e=0.5,sd_e = 1,beta_l_e = 0, rou = 0.5){
+Simulate_IV <- function(Nrep = 1000, N=1000, p1=0.35,p2=0.25, beta_o_e=0, beta_f_e=0, beta_m_e=0, beta_u_e=0.5,sd_e = 1,beta_l_e = 0, rou = 0.5){
 
   
   q1 <- 1 - p1                      
