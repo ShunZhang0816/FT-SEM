@@ -1,5 +1,5 @@
 # FT-SEM
-The simulation and empirical study code for the paper entitled “A robust and powerful GWAS method for family trios supporting within-family Mendelian randomization analysis”
+The simulation and empirical study code for the paper entitled “Multivariate GWAS framework for family trios with parental phenotypes to control dynastic effects”
 
 
 # Installation
